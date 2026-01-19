@@ -1,0 +1,10 @@
+@font-face {
+	font-family: "my font";
+	src: local("Viner Hand ITC"), local(Viner Hand ITC), url(Candara);
+	font-weight: 400;
+	font-style: normal;
+}
+
+#atRules>h2 {
+	text-shadow: -1px 1px 2px #494;
+}

@@ -1,0 +1,116 @@
+body {
+	background-color: #010b12;
+	color: #04c9ee;
+	font-family: sans-serif;
+	margin: 0;
+}
+
+main, footer {
+	color: #7489ee;
+}
+
+nav {
+	background-color: #cedfff;
+	padding: 4px 0;
+	margin: 0;
+	width: 100%;
+	border-bottom: 2px solid #ffffff;
+}
+
+nav>ul>li {
+	display: inline-block;
+	padding: 0 4px;
+	text-align: center;
+	transition: font-weight 0.6s;
+}
+
+nav>ul>li:hover {
+	background-color: #becfef;
+}
+
+nav>ul>li>a {
+	color: #0b151b;
+	text-decoration: none;
+}
+
+h1 {
+	text-align: center;
+}
+
+h2 {
+	padding-left: 2%;
+	border-bottom: dotted 2px #2459bb;
+}
+
+article {
+	border: 4px groove #2459bb;
+	padding: 2px 6px;
+	margin: 2%;
+	background-color: #0b151b;
+	box-shadow: 0 0 4px 5px #2459bb;
+}
+
+time {
+	font-size: 0.8em;
+}
+
+mark {
+	background-color: #ffffff;
+	padding: 2px 1px;
+}
+
+q {
+	font-style: italic;
+}
+
+a {
+	color: #ffffff;
+}
+
+footer {
+	text-align: center;
+}
+
+.alternative {
+	background-color: #345475;
+}
+
+table {
+	caption-side: top;
+}
+
+.aTable {
+	text-align: center;
+}
+
+.aTable th {
+	background-color: #234567;
+	font-weight: bold;
+	font-size: 1.1em;
+}
+
+.aTable>tbody td {
+	background-color: #5375a7;
+}
+
+.aTable>tfoot td {
+	background-color: #931547;
+	font-size: 0.8em;
+}
+
+input[type=search] {
+	background: url("magnifyingglass.png") #ffffff right no-repeat;
+	padding-right: 20px;
+}
+
+input[type=email]:valid {
+	background: #fff;
+}
+
+input[type=email]:invalid {
+	background: #f00;
+}
+
+input[type=number]:invalid {
+	background: #f00;
+}

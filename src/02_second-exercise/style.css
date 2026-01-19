@@ -1,0 +1,92 @@
+body {
+	background-color: #96a8c8;
+}
+
+div, ul {
+	border: 2px solid #000000;
+}
+
+div {
+	background-color: #ffffff;
+	font-family: sans-serif;
+	margin: 1% 4%;
+}
+
+ul {
+	background: #eeeeee url("./menu.png");
+	background-repeat: no-repeat;
+	background-position: bottom right;
+	font-family: arial;
+	margin: 1.5% 4%;
+	padding: 2.5% 0 3.5% 3.75%;
+}
+
+p {
+	line-height: 1em; /* Ideally this would be 2px, but if I reduce it more, when the window is not large enought to fit an entire paragraph in one row, then the rows of each paragraph will be one on top of the other. */
+}
+
+strong {
+	background-color: #fc6;
+	padding: 2px;
+}
+
+img {
+	width: 302px;
+}
+
+ul li {
+	margin-top: 1%;
+}
+
+ul a {
+	color: #000000;
+	text-decoration: none;
+	padding-bottom: 1px;
+	border-bottom: dotted 1px #000000;
+}
+
+#header {
+	padding: 0 0 0.5% 3%;
+}
+
+#header p {
+	color: #333;
+	font-family: serif;
+	font-variant: small-caps;
+	font-weight: bold;
+}
+
+#header a {
+	text-decoration: none;
+	border-bottom: dashed 1px;
+}
+
+#comic {
+	text-align: center;
+	padding-bottom: 1.75%;
+}
+
+#comic img {
+	padding-bottom: 2%;
+}
+
+#comic p {
+	font-style: italic;
+	font-size: 80%;
+}
+
+.romance {
+	color: #ac2d2d;
+}
+
+.sarcasm {
+	color: #30ac2d;
+}
+
+.math {
+	color: #2d45ac;
+}
+
+.language {
+	color: #e99613;
+}

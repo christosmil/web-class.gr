@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<title>HTML Intermediate</title>
+		<!-- <meta http-equiv="refresh" content="3" /> --> <!-- not recommended for sane people -->
+		<meta name="description" content="This is my really, really, REALLY exciting web page about air conditioners" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" /> <!-- it is advised to avoid user-scalable=no value in content attribute to allow users to resize the document as they wish -->
+		<link rel="stylesheet" href="style-html-intermediate.css" />
+	</head>
+	<body>
+		<h1>HTML intermediate tutorial</h1>
+		
+		<h2>div and span tags</h2>
+		<div id="scissors">
+			<p>This is <span class="paper">crazy</span></p>
+		</div>
+		
+		<h2>Abbreviations</h2>
+		<p>This web site is about <abbr title="HyperText Markup Language">HTML</abbr> and <abbr title="Cascading Style Sheets">CSS</abbr>.</p>
+		
+		<h2>Quotes, Blockquotes, Citations, Code and Preformatted text</h2>
+		<p>So I asked Bob about quotations on the Web and he said <q>I know as much about quotations as I do about pigeon fancying</q>. Luckily, I found HTML Dog and it said:</p>
+		<blockquote cite="https://www.htmldog.com/guides/html/intermediate/text/">
+			<p>blockquote and q are used for quotations. blockquote is generally used for standalone multi-line quoatations whereas q is used for shorter, in-line quotations.</p>
+		</blockquote>
+		<figure>
+			<blockquote>The Galapagos islands studies proved evolution via the observation of different species and their evolutionary line throughout the years.</blockquote>
+			<figcaption>Charles Darwin</figcaption>
+		</figure>
+		<p>According to <cite>the Bible</cite>, after six days God said <q>screw this for a lark, I'm having a nap</q>.</p>
+		<p>If you add the line <code><var>givevaderachuckle</var> = true;</code> to the <code>destroy_planet</code> subroutine and then type <kbd>ilovejabba</kbd> into the console, the big bad green Death Star laser will etch <samp>Slug lover!</samp> on the planet's surface.</p>
+		<pre><code>
+&lt;div id="intro"
+	&lt;h1&gt;Some heading&lt;/h1&gt;
+	&lt;p&gt;Some paragraph paragraph thing thing thingy.&lt;/p&gt;
+&lt;/div&gt;
+		</code></pre>
+		
+		<h2>Tables: table header, colspan, rowspan</h2>
+		<table>
+		<tr>
+			<th scope="col">Column 1 heading</th>
+			<th scope="col">Column 2 heading</th>
+			<th scope="col">Column 3 heading</th>
+		</tr>
+		<tr>
+			<td>Row 2, cell 1</td>
+			<td colspan="2">Row 2, cell 2, also spanning Row 2, cell 3</td> <!-- Even if I add more columns in the colspan attribure, they will not appear since in the table header 4 columns are defined. However, if I add more td tags, they will appear. -->
+		</tr>
+		<tr>
+			<td rowspan="2">Row 3, cell 1, also spanning Row 4, cell 1</td>
+			<td>Row 3, cell 2</td>
+			<td>Row 3, cell 3</td>
+		</tr>
+		<tr>
+			<td>Row 4, cell 2</td>
+			<td>Row 4, cell 3</td>
+		</tr>
+	</table>
+	
+	<h2>Some random glossary thing (description lists)</h2>
+	<dl>
+		<dt>HTML</dt>
+		<dd>Abbreviation for HyperText Markup Language - a language used to make web pages.</dd>
+		
+		<dt>Dog</dt>
+		<dd>Any carnivorous animal belonging to the family Canidae.</dd>
+		<dd>The domesticated sub-species of the family Canidae, Canis lupus familiaris.</dd>
+		
+		<dt>Moo juice</dt>
+		<dt>Cat beer</dt>
+		<dt>Milk</dt>
+		<dd>A white liquid produced by cows and used for human consumption.</dd>
+	</dl>
+	
+	<h2>Author contact details (address)</h2>
+	<address>
+		<ul>
+			<li>0123-156-7890</li>
+			<li>author_dude@noplaceinteresting.com</li>
+			<li>http://www.noplaceinteresting.com/contactme/</li>
+		</ul>
+	</address>
+	
+	<h2>Definition terms</h2>
+	<p>Bob's <dfn title="Dog">canine</dfn> mother and <dfn title="Horse">equine</dfn> father sat him down and carefully explained that he was an <dfn title="A mutation that combines two or more sets of chromosomes from different species">allopolyploid</dfn> organism.</p>
+	<h2>Bidirectional text</h2>
+	<p><bdo dir="ltr">html dog</bdo>, <bdo dir="rtl">god lmth</bdo></p>
+	
+	<h2>Editorial</h2>
+	<p>I have decided to <del datetime="2013-01-26">decrease</del> <ins cite="http://www.icecreamforall.com/changeofpolicy">increase</ins> the amount of free ice cream that the State will provide for its citizens.</p>
+	
+	<h2>Sectioning</h2>
+	<article>
+		<h3>An article</h3>
+		<section id="intro">
+			<h4>Just a section heading for introduction</h4>
+			<p>[An introduction]</p>
+		</section>
+		<section id="main_content">
+			<h4>Just a section heading for main content</h4>
+			<p>[Content]</p>
+		</section>
+		<section id="related">
+			<h4>Just a section heading for related</h4>
+			<ul>
+				<li><a href="that.html">That related article</a></li>
+				<li><a href="this.html">This related article</a></li>
+			</ul>
+		</section>
+	</article>
+	<article>
+		<h3>Another article</h3>
+		<header>
+			<h4>Alternatively&hellip;</h4>
+			<p>[An introduction]</p>
+		</header>
+		<section id="main_content_2">
+			<h4>Just a section heading for main content</h4>
+			<p>[Content]</p>
+		</section>
+		<footer>
+			<p>[End notes]</p>
+		</footer>
+	</article>
+	<section id="main_content_3">
+		<h3>Tixall</h3>
+		<p>[All about Tixall]</p>
+		<aside>
+			<h4>Tixall Obelisk</h4>
+			<p>[A short note about Tixall Obelisk]</p>
+		</aside>
+		<p>[Maybe a bit more about Tixall]</p>
+	</section>
+	<figure>
+		<img src="obelisk.jpg">
+		<figcaption>Tixall Obelisk</figcaption>
+	</figure>
+	<nav id="main_nav">
+		<ul>
+			<li><a href="/tutorials/">Tutorials</a></li>
+			<li><a href="/techniques/">Techniques</a></li>
+			<li><a href="/examples/">Examples</a></li>
+			<li><a href="/references/">References</a></li>
+		</ul>
+	</nav>
+	<footer>
+		<p>[Copyright bumf]</p>
+	</footer>
+	</body>
+</html>

@@ -1,0 +1,400 @@
+@import url(morestyles.css);
+body {
+	font-family: "my font", Georgia;
+	width: 85%;
+	margin: auto;
+	background: #acb;
+	background: linear-gradient(to top right, #6e7, #acb);
+	color: #132;
+}
+
+* {
+	margin: 0;
+}
+
+header {
+	
+}
+
+main {
+	
+}
+
+h1 {
+	text-align: center;
+	text-shadow: 0 0 10px #0d0;
+	padding: 50px;
+	background-image: url("magnifyingglass.png");
+	color: rgba(0,50,0,0.4);
+}
+
+footer {
+	text-align: center;
+}
+
+article {
+	background: #fff;
+	margin-bottom: 14px;
+	padding: 2px 6px;
+	margin-top: 20px;
+	box-shadow: 0px 0px 6px 2px #fff;
+}
+
+div {
+	margin-top: 10px;
+	margin: 10px 10px 0 0;
+}
+
+#marilyn {
+	border-radius: 20px;
+}
+
+#ok_a_border_then {
+	border: 2px groove #8b2;
+	border-radius: 20px;
+	box-shadow: 0px 0px 6px 2px #8b2;
+	padding: 2px 6px;
+}
+
+#monroe {
+	border-radius: 6px 12px 18px 24px;
+	border: 2px groove #8b2;
+	padding: 2px 6px;
+}
+
+#nanoo {
+	background: #c22;
+	border-radius: 50px/100px;
+	width: 100px;
+	height: 150px;
+	border-bottom-left-radius: 50px;
+	border-bottom-right-radius: 50px;
+	box-shadow: 0px 0px 2px 2px #d00;
+	margin: auto;
+}
+
+.doors {
+	background: rgba(200, 40, 40, 0.4);
+	border-radius: 100px/100px;
+	width: 100px;
+	height: 150px;
+	border-bottom-left-radius: 20px;
+	border-bottom-right-radius: 20px;
+	box-shadow: 0px 0px 2px 2px #d00;
+	margin: auto;
+}
+
+#door1 {
+	float: left;
+}
+
+#door3 {
+	float: right;
+}
+
+.doors:hover {
+	box-shadow: 0px 0px 6px 4px #dd0;
+	background: #dd0;
+	transition: 0.4s;
+}
+
+#talkbubbleOne {
+	width: 100px;
+	height: 50px;
+	border-radius: 200px 100px 50px 40px;
+	background: #fff;
+	margin-right: 20px;
+}
+
+#talkbubbleTwo {
+	width: 100px;
+	height: 50px;
+	border-radius: 100px 200px 40px 50px;
+	background: #fff;
+	margin-left: 20px;
+}
+
+.testBoxShadow {
+	background: #08a;
+	width: 100px;
+	height: 100px;
+	box-shadow: 5px 5px 3px 1px rgba(200,200,200, 0.4);
+}
+
+.testBoxShadowTwo {
+	background: #08a;
+	width: 100px;
+	height: 100px;
+	box-shadow: inset 0 0 7px 5px #ddd;
+}
+
+.articleDarkAges {
+	background-color: #000;
+	color: #900;
+	box-shadow: 0 0 6px 2px #000;
+	font-family: "Brush Script MT";
+	font-size: 1.2em;
+}
+
+.testTextShadow {
+	text-shadow: 0 0 12px #b00;
+}
+
+#contact {
+	display: block;
+}
+
+#genus_examples>li {
+	border: 1px solid #f00;
+}
+
+h3 + p {
+	font-weight: bold;
+}
+
+#smut {
+	width: 100px;
+	height: 100px;
+	background: hsl(36, 100%, 50%);
+}
+
+#rabbit {
+	width: 100px;
+	height: 100px;
+	background: hsla(0, 75%, 75%, 0.8);
+}
+
+#europeanCups>div {
+	background: #072aa2;
+	color: #fff;
+	text-align: center;
+	border-radius: 6px;
+	font-size: 26px;
+}
+
+.homeTeam>img, .awayTeam>img {
+	width: 26px;
+	padding: 2px 0 2px 2px;
+}
+
+.homeTeam {
+	float: left;
+	width: 22%;
+	margin: auto;
+	text-align: right;
+}
+
+.awayTeam {
+	float: right;
+	width: 22%;
+	margin: auto;
+	text-align: left;
+}
+
+abbr[title] {
+	border-bottom: 1px dotted #444;
+}
+
+input[type="text"] {
+	width: 200px;
+}
+
+input[type="text"][disabled] {
+	border: 1px groove #f84;
+}
+
+a[href^="http"] {
+	font-family: Verdana;
+	padding-right: 16px;
+	background: url(magnifyingglass.png) right no-repeat;
+}
+
+a[href^="#"] {
+	color: #d48;
+}
+
+#attributeSelectors img[src$=".png"] {
+	text-align: center;
+	border: 2px groove #4d8;
+}
+
+#transitions a:link {
+	transition: color .5s linear, font-size 2s ease, transform 1s linear;
+	color: hsl(36,50%,50%);
+}
+
+#transitions a:hover {
+	color: hsl(36,100%,50%);
+	font-size: 1.2em;
+	transform: rotate(45deg);
+}
+
+div#bg_image {
+	width: 100px;
+	height: 100px;
+	background: url(magnifyingglass.png) right bottom no-repeat, url(stars.jpg);
+}
+
+div#another_bg_image {
+	width: 400px;
+	height: 200px;
+	border: 10px solid rgba(0,255,0,.5);
+	padding: 20px;
+	background: url(stars.jpg) 0 0 no-repeat content-box;
+}
+
+#transformations div {
+	width: 100px;
+	height: 100px;
+}
+
+#transformations div {
+	background: hsl(36, 100%, 50%);
+}
+
+#rotate {
+	transform: rotate(-10deg);
+}
+
+#skew {
+	transform: skewX(20deg) skewY(10deg);
+}
+
+#scale {
+	transform: scale(2,.5);
+}
+
+#translate {
+	transform: translate(10px, 20px);
+}
+
+#mixingThingsUp {
+	transform: rotate(-10deg) scale(2);
+}
+
+#mixingThingsUpTwo {
+	transform: matrix(2, -0.35, 0.35, 2, 0, 0);
+}
+
+#transformFromOrigin {
+	transform: rotate(-15deg);
+	transform-origin: bottom right;
+}
+
+#gradients div {
+	width: 200px;
+	height: 100px;
+}
+
+#linear_gradient {
+	background: linear-gradient(to bottom left, hsl(0,100%,50%), hsl(60,100%,50%), hsl(120,100%,50%), hsl(180,100%,50%), hsl(240,100%,50%), hsl(300,100%,50%));
+}
+
+#radial_gradient {
+	background: radial-gradient(at top left, #bba, #007);
+	background: -webkit-radial-gradient(at top left, #bba, #007);
+
+}
+
+#color_stop {
+	background: linear-gradient(135deg, hsl(36, 100%, 50%) 10%, hsl(72,100%,50%) 60%, #fff 90%);
+}
+
+#gradients #education_progress {
+	width: 100%;
+	height: 20px;
+	border-radius: 20px;
+	background: linear-gradient(to right, rgba(220, 53, 69, 1) 0, rgba(230, 92, 0, 1) 27.3%, rgba(220, 220, 69, 1) 40.9%, rgba(53, 220, 69, 1) 54.5%, rgba(102, 204, 255, 1) 59%,  rgba(50, 50, 255, 1) 86.3%, rgba(204, 0, 204, 1) 95.4%);
+	box-shadow: 0 0 10px 2px #36c;
+}
+
+#repeating_gradient_one {
+	background: repeating-linear-gradient(45deg, #fff, #000 15px, #fff 30px);
+}
+
+#repeating_gradient_two {
+	background: repeating-radial-gradient(#d94, #800 15px);
+}
+
+#gradients #education {
+	width: 100%;
+	box-shadow: 2px 4px 6px 2px #bbb;
+	height: 20px;
+	border-radius: 20px;
+}
+
+#gradients #elementary {
+	float: left;
+	box-shadow: 2px 4px 6px 2px #a00;
+	width: 27.3%;
+	height: 20px;
+	border-radius: 20px 0 0 20px;
+	background: repeating-linear-gradient(45deg, #a00, #e00 10px);
+}
+
+#gradients #gymnasium {
+	float: left;
+	box-shadow: 2px 4px 6px 2px #a40;
+	width: 13.6%;
+	height: 20px;
+	background: repeating-linear-gradient(45deg, #a40, #e40 10px);
+}
+
+#gradients #lyceum {
+	float: left;
+	box-shadow: 2px 4px 6px 2px #aa0;
+	width: 13.6%;
+	height: 20px;
+	background: repeating-linear-gradient(45deg, #aa0, #ee0 10px);
+}
+
+#gradients #unipi {
+	float: left;
+	box-shadow: 2px 4px 6px 2px #0a0;
+	width: 4.5%;
+	height: 20px;
+	background: repeating-linear-gradient(45deg, #0a0, #0e0 10px);
+}
+
+#gradients #nkua_undergrad {
+	float: left;
+	box-shadow: 2px 4px 6px 2px #48c;
+	width: 27.3%;
+	height: 20px;
+	background: repeating-linear-gradient(45deg, #48c, #6af 10px);
+}
+
+#gradients #nkua_grad {
+	float: left;
+	box-shadow: 2px 4px 6px 2px #248;
+	width: 9.1%;
+	height: 20px;
+	background: repeating-linear-gradient(45deg, #248, #46a 10px);
+}
+
+#gradients #nkua_phd {
+	float: left;
+	box-shadow: 2px 4px 6px 2px #628;
+	width: 4.6%;
+	height: 20px;
+	border-radius: 0 20px 20px 0;
+	background: repeating-linear-gradient(45deg, #628, #84a 10px);
+}
+
+@media screen and (max-width: 1000px){
+	body {
+		width: 95%;
+	}
+	
+	.doors {
+		margin-bottom: 2%;
+	}
+
+	#door1 {
+		float: none;
+	}
+
+	#door3 {
+		float: none;
+	}
+}

@@ -1,0 +1,80 @@
+* {
+	font-family: "Courier New";
+}
+
+body {
+	color: #153759;
+	background-color: #908765;
+}
+
+h1 {
+	text-align: center;
+	background-color: #706745;
+	text-shadow: 1px 1px 2px #000038;
+	font-variant: small-caps;
+}
+
+h2 {
+	text-indent: 22px;
+	border-bottom: 4px groove #908765;
+}
+
+article {
+	background-color: #959270;
+	border: 4px solid #807755;
+	box-shadow: 0px 0px 10px 6px #706745;
+	padding: 0 6px;
+	margin: 20px 0;
+}
+
+fieldset {
+	border: 4px ridge #908765;
+}
+
+a, footer>a:visited  {
+	color: #153759;
+	text-decoration: underline dashed;
+}
+
+footer, footer>a {
+	text-align: center;
+	background-color: #706745;
+}
+
+li a:hover {
+	font-weight: bold;
+	text-decoration: none;
+	background-color: #706745;
+}
+
+.infotext {
+	font-size: small;
+}
+
+.button {
+	color: #153759;
+	background-color: #706745;
+	border: 2px solid #666341;
+	border-radius: 2px;
+}
+
+.button:hover {
+	font-weight: bold;
+	border: 2px solid #636139;
+	box-shadow: 0px 0px 2px 3px #807755;
+}
+
+.textspace {
+	color: #153759;
+	background-color: #908765;
+	border: 2px solid #666341;
+	border-radius: 2px;
+}
+
+.listFiles {
+	padding: 0 0 0 18px;
+}
+
+.listFiles>li {
+	list-style-image: url('./list-item.png');
+}

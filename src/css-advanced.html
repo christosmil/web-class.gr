@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<title>CSS Advanced</title>
+		<link rel="stylesheet" href="css-advanced-style.css" />
+	</head>
+	<body>
+		<header>
+			<nav>
+				<ul>
+					<li><a href="#">Home</a></li>
+					<li>
+						Garage
+						<ul>
+							<li><a href="#">Porsche</a></li>
+							<li><a href="#">Ferrari</a></li>
+							<li><a href="#">Aston Martin</a></li>
+						</ul>
+					</li>
+					<li><a href="#">Garden</a></li>
+				</ul>
+			</nav>
+		</header>
+		<main>
+			<h1>CSS advanced</h1>
+			<article>
+				<h2>Some header</h2>
+				<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. <span><img src="magnifyingglass.png" alt="a magnifying glass" /></span>Mauris eu enim in tortor scelerisque hendrerit. Quisque volutpat pellentesque luctus. Sed ut arcu ultricies, aliquam justo non, viverra neque. Ut viverra est et nisi suscipit euismod. Duis nec aliquam ligula. Nulla eu scelerisque mi. Curabitur molestie lorem et lorem malesuada mattis. Duis bibendum vulputate magna eget laoreet. Suspendisse aliquam lacus ac fermentum imperdiet. Maecenas at nunc ligula. Sed sit amet est ultrices, condimentum metus a, auctor magna. Quisque tempus fringilla purus. Phasellus sed iaculis purus. Morbi eget tincidunt nibh. Curabitur porta diam quis enim iaculis, in viverra libero tincidunt.</p>
+				<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris eu enim in tortor scelerisque hendrerit. Quisque volutpat pellentesque luctus. Sed ut arcu ultricies, aliquam justo non, viverra neque. Ut viverra est et nisi suscipit euismod.</p>
+				<div><img src="magnifyingglass.png" alt="a magnifying glass" /></div>
+				<p>Duis nec aliquam ligula. Nulla eu scelerisque mi. Curabitur molestie lorem et lorem malesuada mattis. Duis bibendum vulputate magna eget laoreet. Suspendisse aliquam lacus ac fermentum imperdiet. Maecenas at nunc ligula. Sed sit amet est ultrices, condimentum metus a, auctor magna. Quisque tempus fringilla purus. Phasellus sed iaculis purus. Morbi eget tincidunt nibh. Curabitur porta diam quis enim iaculis, in viverra libero tincidunt.</p>
+			</article>
+			<article>
+				<h2>Test dimensions in box model</h2>
+				<div class="testWidthOne">some text</div>
+				<div class="testWidthTwo">some text</div>
+				<div class="testHeightOne">a</div>
+				<div class="testHeightTwo">a</div>
+				<div class="testDimensionsOne">
+					<div class="testDimensionsTwo"></div>
+				</div>
+			</article>
+			<article>
+				<h2>Visibility</h2>
+				<p>Lorem ipsum <span class="nonVisible">dolor sit amet</span>, consectetur adipiscing elit.</p>
+				<div class="testVisibility"></div>
+				<div class="testVisibility nonVisible"></div>
+				<div class="testVisibility"></div>
+				<div class="testVisibility nonVisible"></div>
+				<div class="testVisibility"></div>
+				<div class="testVisibility nonVisible"></div>
+				<div class="testVisibility"></div>
+				<div class="testVisibility nonVisible"></div>
+				<div class="testVisibility"></div>
+				<div class="testVisibility nonVisible"></div>
+				<div class="testVisibility"></div>
+				<p>Lorem ipsum <span class="displayNone">dolor sit amet</span>, consectetur adipiscing elit.</p>
+				<div class="testVisibility"></div>
+				<div class="testVisibility displayNone"></div>
+				<div class="testVisibility"></div>
+				<div class="testVisibility displayNone"></div>
+				<div class="testVisibility"></div>
+				<div class="testVisibility displayNone"></div>
+				<div class="testVisibility"></div>
+				<div class="testVisibility displayNone"></div>
+				<div class="testVisibility"></div>
+				<div class="testVisibility displayNone"></div>
+				<div class="testVisibility"></div>
+				<div class="testVisibility displayNone"></div>
+				<div class="testVisibility"></div>
+				<p>Lorem ipsum <span class="displayBlock">dolor sit amet,</span> consectetur adipiscing elit.</p>
+				<p class="displayInline">Lorem ipsum</p><h3 class="displayInline">Lorem ipsum</h3><p class="displayInline">Lorem ipsum</p>
+			</article>
+			<article>
+				<h2>Floats</h2>
+				<div class="floatLeft"></div><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris eu enim in tortor scelerisque hendrerit. Quisque volutpat pellentesque luctus. Sed ut arcu ultricies, aliquam justo non, viverra neque. Ut viverra est et nisi suscipit euismod. Duis nec aliquam ligula. Nulla eu scelerisque mi.</p><div class="floatRight"></div>
+				<div id="header"></div>
+				<div id="left"></div>
+				<div id="right"></div>
+				<div id="middle"></div>
+			</article>
+			<article>
+				<h2>Position</h2>
+				<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris eu enim in tortor scelerisque hendrerit. Quisque volutpat pellentesque luctus. Sed ut arcu <span class="moveDownInline">ultricies</span>, aliquam justo non, viverra neque. Ut viverra est et nisi suscipit euismod. Duis nec aliquam ligula. Nulla eu scelerisque mi.</p>
+				<div class="posAbsolute"></div>
+			</article>
+			<article>
+				<h2>Selector stack order</h2>
+				<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris eu enim in tortor scelerisque hendrerit. Quisque volutpat pellentesque luctus. Sed ut arcu ultricies, aliquam justo non, viverra neque. Ut viverra est et nisi suscipit euismod. Duis nec aliquam ligula. Nulla eu scelerisque mi.</p>
+				<p class="classOfP">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris eu enim in tortor scelerisque hendrerit. Quisque volutpat pellentesque luctus. Sed ut arcu ultricies, aliquam justo non, viverra neque. Ut viverra est et nisi suscipit euismod. Duis nec aliquam ligula. Nulla eu scelerisque mi.</p>
+				<p id="idOfP" class="classOfP">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris eu enim in tortor scelerisque hendrerit. Quisque volutpat pellentesque luctus. Sed ut arcu ultricies, aliquam justo non, viverra neque. Ut viverra est et nisi suscipit euismod. Duis nec aliquam ligula. Nulla eu scelerisque mi.</p>
+				<p class="classOfP classOfAnotherP">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris eu enim in tortor scelerisque hendrerit. Quisque volutpat pellentesque luctus. Sed ut arcu ultricies, aliquam justo non, viverra neque. Ut viverra est et nisi suscipit euismod. Duis nec aliquam ligula. Nulla eu scelerisque mi.</p>
+			</article>
+		</main>
+		<footer>
+			<p>&copy; 2021 Christos Milarokostas</p>
+		</footer>
+	</body>
+</html>

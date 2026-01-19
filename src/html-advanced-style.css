@@ -1,0 +1,27 @@
+body {
+	background: url('360_F_213567841_SiyyM6H4y067caRy58iLulWazeezPaui.jpg') #010b12;
+	background-repeat: repeat-x;
+	color: #7489ee;
+	font-family: serif;
+}
+
+h1 {
+	padding-top: 360px;
+	text-align: center;
+}
+
+article, form {
+	background-image: url('background-image.png');
+	margin: 3% 5%;
+	border: 4px groove #2459bb;
+	padding: 1% 2%;
+	box-shadow: 0px 0px 10px 4px #7489ee;
+}
+
+a {
+	color: #ffffff;
+}
+
+fieldset {
+	border: ridge 2px #7489ee;
+}

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>HTML Advanced - htmldog.com</title>
+		<link href="html-advanced-html-dog-style.css" rel="stylesheet" />
+	</head>
+	<body>
+		<header>
+			<nav>
+				<ul>
+					<li><a href="#">Home</a></li>
+					<li><a href="#">This</a></li>
+					<li><a href="#">That</a></li>
+				</ul>
+			</nav>
+		</header>
+		<main>
+			<h1>This page</h1>
+			<article>
+				<h2>Time, Mark and "Presentational" Tags</h2>
+				<p><time datetime="2021-08-25">Wednesday 25 August 2021</time></p>
+				<p><q>Today marks the <mark>completion</mark> of the <abbr title="HyperText Markup Language">HTML</abbr> tutorial</q>, as web-class.gr states.</p>
+				<p></p>
+			</article>
+			<article>
+				<h2>Tables: Columns, Headers, and Footers</h2>
+				<table>
+					<caption>Locust mating habits</caption>
+					<colgroup>
+						<col />
+						<col span="2" class="alternative" />
+					</colgroup>
+					<tr>
+						<td>This</td>
+						<td>That</td>
+						<td>The other</td>
+					</tr>
+					<tr>
+						<td>Ladybird</td>
+						<td>Locust</td>
+						<td>Lunch</td>
+					</tr>
+				</table>
+				<table class="aTable">
+					<thead>
+						<tr>
+							<th>Header 1</th>
+							<th>Header 2</th>
+							<th>Header 3</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>Cell 1</td>
+							<td>Cell 2</td>
+							<td>Cell 3</td>
+						</tr>
+					</tbody>
+					<tfoot>
+						<tr>
+							<td>Footer 1</td>
+							<td>Footer 2</td>
+							<td>Footer 3</td>
+						</tr>
+					</tfoot>
+				</table>
+			</article>
+			<article>
+				<h2>Accessible Links</h2>
+				<a href="#content">Skip to content</a>
+				<ul>
+					<li><a href="here.html" tabindex="1">Here</a></li>
+					<li><a href="there.html" tabindex="3">There</a></li>
+					<li><a href="limbo.html" tabindex="2">Limbo</a></li>
+				</ul>
+				<p>I'm really bad at writing link text. <a href="inept.html" title="Why I'm rubbish at writing link text: An explanation and an apology.">Click here</a> to find out more. <a href="somepage.html" accesskey="s">Some page</a></p>
+				<section id="content">
+					<h3>Some content</h3>
+					<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris eu enim in tortor scelerisque hendrerit. Quisque volutpat pellentesque luctus. Sed ut arcu ultricies, aliquam justo non, viverra neque. Ut viverra est et nisi suscipit euismod. Duis nec aliquam ligula. Nulla eu scelerisque mi. Curabitur molestie lorem et lorem malesuada mattis. Duis bibendum vulputate magna eget laoreet. Suspendisse aliquam lacus ac fermentum imperdiet. Maecenas at nunc ligula. Sed sit amet est ultrices, condimentum metus a, auctor magna. Quisque tempus fringilla purus. Phasellus sed iaculis purus. Morbi eget tincidunt nibh. Curabitur porta diam quis enim iaculis, in viverra libero tincidunt.</p>
+				</section>
+			</article>
+			<article>
+				<h2>Accessible Forms</h2>
+				<h3>One form</h3>
+				<form>
+					<fieldset>
+						<legend>Just a form</legend>
+						<p><label for="yourName">Your name </label><input type="text" name="yourName" id="yourName" /></p>
+					</fieldset>
+				</form>
+				<h3>A second form</h3>
+				<form action="somescript.php">
+					<fieldset>
+						<legend>Name</legend>
+						<p>First Name <input name="firstName" /></p>
+						<p>Last Name <input name="lastName" /></p>
+					</fieldset>
+					<fieldset>
+						<legend>Address</legend>
+						<p>Addess <textarea name="address"></textarea></p>
+						<p>Postal code <input name="postcode" /></p>
+					</fieldset>
+				</form>
+				<h3>A third form</h3>
+				<form>
+					<fieldset>
+						<legend>Select countries from continents</legend>
+						<p><select name="country">
+							<optgroup label="Africa">
+								<option value="gam">Gambia</option>
+								<option value="mad">Madagascar</option>
+								<option value="nam">Namibia</option>
+							</optgroup>
+							<optgroup label="Europe">
+								<option value="fra">France</option>
+								<option value="rus">Russia</option>
+								<option value="uk">United Kingdom</option>
+							</optgroup>
+							<optgroup label="North America">
+								<option value="can">Canada</option>
+								<option value="mex">Mexico</option>
+								<option value="usa">USA</option>
+							</optgroup>
+						</select></p>
+					</fieldset>
+				</form>
+				<h3>A fourth form</h3>
+				<form>
+					<fieldset>
+						<legend>Navigating fields</legend>
+						<p><label for="firstName">First Name </label><input type="text" name="firstName" id="firstName" accesskey="f" tabindex="4" /></p>
+					</fieldset>
+				</form>
+			</article>
+			<article>
+				<h2>HTML5 Forms Pt.1: Input Types</h2>
+				<form>
+					<fieldset>
+						<legend>Extra input types</legend>
+						<p><label for="search">Search </label><input type="search" id="search" name="search" /></p>
+						<p><label for="telephone_number">Tel. </label><input type="tel" name="telephone_number" id="telephone_number" /></p>
+						<p><label for="web_address">url </label><input type="url" name="web_address" id="web_address" /></p>
+						<p><label for="email_address">email </label><input type="email" name="email_address" id="email_address" /></p>
+						<p><label for="quantity">How many pidgeonholes do you have? </label><input type="number" name="quantity" id="quantity" step="2" min="20" max="30"/></p>
+						<p><label for="temperature">Temperature </label><input type="range" name="temperature" id="temperature" step="1" min="15" max="25" /></p>
+						<p><label for="someDate">Date </label><input type="date" name="someDate" id="someDate" /></p>
+						<p><label for="color">Color </label><input type="color" name="color" id="color" /></p>
+						<p><label for="reset_button"></label><input type="reset" name="reset_button" id="reset_button" value="Reset" /></p>
+					</fieldset>
+				</form>
+			</article>
+			<article>
+				<h2>HTML5 Forms Pt.2: Attributes and Data Lists</h2>
+				<form>
+					<fieldset>
+						<legend>Extra attributes and data lists</legend>
+						<p><label for="different_email_address">Email address </label><input type="email" id="different_email_address" name="different_email_address" placeholder="you@somedomain.com" /></p>
+						<p><label for="somequery">Your query </label><input type="search" name="somequery" id="somequery" autofocus /></p>
+						<p><label for="country">Country </label><input type="text" id="country" name="country" list="countryname" />
+						<datalist id="countryname">
+							<option value="Afghanistan">
+							<option value="Albania">
+							<option value="Algeria">
+							<option value="Algeria">
+							<option value="Andorra">
+							<option value="Armenia">
+							<option value="Australia">
+							<option value="Austria">
+							<option value="Azerbaijan">
+						</datalist></p>
+					</fieldset>
+				</form>
+			</article>
+			<article>
+				<h2>Embedded Content: Video, Audio, and Canvas</h2>
+				<video src="videoplayback.mp4" width="300" height="200" poster="magnifyingglass.png" loop muted autoplay controls>
+					<img src="magnifyingglass.png" alt="Just an alternative if both video tag and image fallback fail" />
+				</video>
+				<audio src="songplayback.mp3" controls>
+					Your stupid browser doesn't support HTML 5 audio.
+				</audio>
+				<canvas id="someCanvas" width="800" height="400">
+					Some fallback
+				</canvas>
+			</article>
+		</main>
+		<footer>
+			<p>&copy; 2021 Christos Milarokostas</p>
+		</footer>
+	</body>
+</html>

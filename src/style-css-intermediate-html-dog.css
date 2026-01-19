@@ -1,0 +1,165 @@
+#top {
+	background-color: #cccccc;
+	padding: 20px;
+}
+
+.intro {
+	color: #ff0000;
+	font-weight: bold;
+}
+
+p.jam {
+	background-color: #a734c1;
+	color: #d1e2f3;
+}
+
+p.jam:first-letter {
+	border-top: 2px solid #000000;
+	border-left: 2px solid #000000;
+}
+
+p.jam:first-line {
+	font-weight: bold;
+}
+
+h2, .thisOtherClass, .yetAnotherClass {
+	color: #ff0000;
+}
+
+#newTop {
+	background-color: #cccccc;
+	padding: 1em;
+}
+
+#newTop h2 {
+	color: #ffff00;
+}
+
+#newTop p {
+	color: #ff0000;
+	font-weight: bold;
+}
+
+a:link {
+	color: #0000ff;
+}
+
+a:visited {
+	color: #ff00ff;
+}
+
+a:active {
+	color: #ff0000;
+}
+
+a:hover {
+	text-decoration: none;
+	color: #0000ff;
+	background-color: #ffff00;
+}
+
+a:focus {
+	background-color: #00ffff;
+}
+
+input:focus, textarea:focus {
+	background: #eeeeee;
+}
+
+#firstChildDiv p:first-child {
+	font-weight: bold;
+	font-size: 40px;
+}
+
+p#testMargins {
+	font: small-caps 14px/1.5 "Times New Roman", times, serif;
+	padding: 30px 10px;
+	border: 1px black groove;
+	border-width: 1px 5px 5px 1px;
+	border-color: #ff0000 #00ff00 #0000ff #ffff00;
+	margin: 10px 50px;
+}
+
+body {
+	background: #ffffff url(http://www.htmldog.com/images/bg.gif) no-repeat top right;
+	background-attachment: fixed;
+}
+
+p {
+	color: #1285cd;
+}
+
+div p {
+	color: #ff0000;
+}
+
+#inlineList li {
+	display: inline;
+	padding-right: 10px;
+}
+
+#noDisplay {
+	display: none;
+}
+
+#hiddenVisibility {
+	visibility: hidden;
+}
+
+#pseudoElementsStuff p::first-letter {
+	font-size: 5.8em;
+	float: left;
+}
+
+#pseudoElementsStuff p::first-line {
+	font-size: 1.4em;
+}
+
+#pseudoElementsStuff blockquote {
+	font-style: italic;
+}
+
+#pseudoElementsStuff blockquote::before {
+	content: open-quote;
+}
+
+#pseudoElementsStuff blockquote::after {
+	content: close-quote;
+}
+
+#pseudoElementsStuff li {
+	padding: 10px;
+}
+
+#pseudoElementsStuff li::after {
+	content: " POW!";
+	background: #ff0000;
+	color: #ffcc00;
+	padding: 6px 2px;
+	border-radius: 12px;
+}
+
+#navigation {
+	float: left;
+	width: 200px;
+}
+
+#navigation2 {
+	float: right;
+	width: 200px;
+	height: 500px;
+}
+
+#content {
+	margin: 0 200px;
+}
+
+#footer {
+	clear: both;
+}
+
+#footer p {
+	color: #ffffff;
+	background-color: #b42345;
+	text-align: center;
+}

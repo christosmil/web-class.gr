@@ -1,0 +1,26 @@
+@font-face {
+	font-family: "my candara";
+	src: local("Century Gothic"), local(Candara), url(Candara);
+	font-weight: 400;
+	font-style: normal;
+}
+
+body {
+	font-family: "my candara";
+}
+
+header {
+	
+}
+
+main {
+	
+}
+
+footer {
+	
+}
+
+h1 {
+	font-variant: small-caps;
+}
